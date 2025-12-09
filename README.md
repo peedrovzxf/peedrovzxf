@@ -1,11 +1,11 @@
-Hi there 👋
-<hr>
-My name is Pedro, I am 17 years old and I live in Chile.
-<hr>
-<h1>About me<h1/>
+# Hi there 👋
 
-* 🌱 I love learning new stuff — games, politics, and of course programming!
-* 🎵 I really love music — rock, pop, trap, rap. I'm always open to anything new!
+My name is Pedro, I am 17 years old and I live in Chile.
+
+## About me
+
+- 🌱 I love learning new stuff — games, politics, and of course programming!
+- 🎵 I really love music — rock, pop, trap, rap. I'm always open to anything new!
 
 <hr>
 
