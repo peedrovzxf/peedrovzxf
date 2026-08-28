@@ -1,3 +1,4 @@
+
 <h1 align="center">Hey, I'm Pedro 👋</h1>
 <h3 align="center">Developer · 18 years old · Chile 🇨🇱</h3>
 
@@ -9,14 +10,16 @@
 
 <h3 align="center">🚀 About me</h3>
 
-- 🔧 I like understanding things by building them from scratch: game servers, databases, apps
-- 🧠 Focused on low-level programming, systems, and music tools
+<p align="center">
+  🔧 I like understanding things by building them from scratch: game servers, databases, apps<br>
+  🧠 Focused on low-level programming, systems, and music tools
+</p>
 
 ---
 
 <h3 align="center">🛠️ Tech Stack</h3>
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -42,3 +45,4 @@
 <p align="center">
   <em>Building things to understand them better.</em>
 </p>
+
