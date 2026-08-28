@@ -26,7 +26,7 @@
 
 ---
 
-### 📊 GitHub Stats
+<h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=peedrovzxf&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
