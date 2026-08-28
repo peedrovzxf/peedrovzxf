@@ -7,14 +7,14 @@
 
 ---
 
-### 🚀 About me
+<h3 align="center">🚀 About me</h3>
 
 - 🔧 I like understanding things by building them from scratch: game servers, databases, apps
 - 🧠 Focused on low-level programming, systems, and music tools
 
 ---
 
-### 🛠️ Tech Stack
+<h3 align="center">🛠️ Tech Stack</h3>
 
 <p align="left">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
